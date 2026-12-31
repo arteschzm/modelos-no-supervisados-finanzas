@@ -1,0 +1,8 @@
+jupyter-book>=2,<3
+jupyter-server
+ipykernel
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib

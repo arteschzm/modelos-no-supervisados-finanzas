@@ -1,0 +1,12 @@
+# Material del autor: no se publica
+_material/
+
+# Salidas de Jupyter Book
+_build/
+
+# Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+.DS_Store

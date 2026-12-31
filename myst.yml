@@ -1,0 +1,64 @@
+version: 1
+
+project:
+  title: "Modelos No Supervisados. Una visión para Finanzas"
+  short_title: "No Supervisados"
+  description: "Libro en español sobre modelos no supervisados aplicados a finanzas. Autoría del Mtro. Arturo Emmanuel Sánchez Muñoz (Universidad de Guadalajara)."
+  github: https://github.com/arteschzm/modelos-no-supervisados-finanzas
+  bibliography:
+    - references.bib
+  authors:
+    - name: "Arturo Emmanuel Sánchez Muñoz"
+      affiliations:
+        - udg
+  affiliations:
+    - id: udg
+      name: "Universidad de Guadalajara"
+      department: "Centro Universitario de Guadalajara"
+  toc:
+    - file: index.md
+    - title: Material preliminar
+      children:
+        - file: preliminar/prefacio.md
+        - file: preliminar/como-usar-este-libro.md
+        - file: preliminar/datos-y-software.md
+    - file: introduccion.md
+    - title: Parte I. Preparación de datos y criterios de calidad
+      children:
+        - file: parte-1/cap-01-curacion-integracion-leakage.md
+        - file: parte-1/cap-02-limpieza-transformacion.md
+        - file: parte-1/cap-03-construccion-variables.md
+        - file: parte-1/cap-04-documentacion-riesgos.md
+        - file: parte-1/cap-05-aplicacion-financiera-1.ipynb
+    - title: Parte II. Agrupamiento para decisiones
+      children:
+        - file: parte-2/cap-06-clustering-particional.md
+        - file: parte-2/cap-07-clustering-jerarquico.md
+        - file: parte-2/cap-08-estabilidad-perfiles.md
+        - file: parte-2/cap-09-implicaciones-financieras.md
+        - file: parte-2/cap-10-aplicacion-financiera-2.ipynb
+    - title: Parte III. Reducción de dimensión y detección de anomalías
+      children:
+        - file: parte-3/cap-11-pca-finanzas.md
+        - file: parte-3/cap-12-deteccion-anomalias.md
+        - file: parte-3/cap-13-reglas-alerta-responsables.md
+        - file: parte-3/cap-14-aplicacion-financiera-3.ipynb
+    - title: Parte IV. Visualización, tablero y reporte ejecutivo
+      children:
+        - file: parte-4/cap-15-visualizacion-grupos-anomalias.md
+        - file: parte-4/cap-16-estructura-tablero.md
+        - file: parte-4/cap-17-nota-ejecutiva-narrativa.md
+        - file: parte-4/cap-18-aplicacion-financiera-4.ipynb
+    - title: Apéndices
+      children:
+        - file: apendices/a-notacion.md
+        - file: apendices/b-entorno-python.md
+        - file: apendices/c-descripcion-datos.md
+        - file: apendices/d-glosario.md
+        - file: apendices/e-soluciones-ejercicios.md
+        - file: apendices/f-lecturas-opcionales.md
+
+site:
+  template: book-theme
+  options:
+    folders: true
