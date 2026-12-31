@@ -5,6 +5,11 @@ project:
   short_title: "No Supervisados"
   description: "Libro en español sobre modelos no supervisados aplicados a finanzas. Autoría del Mtro. Arturo Emmanuel Sánchez Muñoz (Universidad de Guadalajara)."
   github: https://github.com/arteschzm/modelos-no-supervisados-finanzas
+  numbering:
+    figure:
+      template: "Figura %s"
+    table:
+      template: "Tabla %s"
   bibliography:
     - references.bib
   authors:
@@ -62,3 +67,4 @@ site:
   template: book-theme
   options:
     folders: true
+    logo_text: "Modelos No Supervisados"
