@@ -46,6 +46,28 @@ Un tablero pierde credibilidad si dos secciones se contradicen. Antes de publica
 - **Mismas unidades y redondeo:** porcentajes con un decimal coherente (`15.5 %`), razones con dos decimales (`1.21`), alineación numérica a la derecha.
 - **Cálculo único:** todos los KPIs, gráficas y tablas deben salir del mismo *DataFrame* o archivo maestro, nunca de copias editadas a mano.
 
+### Plano visual de referencia (de lo general a lo accionable)
+
+Un acomodo limpio que cabe en una sola pantalla o lámina ejecutiva sigue esta cuadrícula:
+
+| Franja | Ancho aproximado | Propósito |
+|---|---|---|
+| **Fila 1 · KPIs** | 4 tarjetas iguales | Responde «¿qué tamaño tiene el análisis y qué salta a la vista?» en 5 segundos |
+| **Fila 2 · Izquierda** | 50 % | Gráfica principal (mapa PCA 2D con grupos y contorno de alertas) |
+| **Fila 2 · Derecha** | 50 % | Dos comparativos compactos (Sharpe por grupo y alertas apiladas por grupo) |
+| **Fila 3 · Acción** | 100 % | Bitácora ordenada de alertas `Alta` y `Media` con motivo y valor $z$ |
+| **Pie de página** | 100 % | Trazabilidad: fuente, fecha de corte, estatus real/simulado, modelo y responsable |
+
+### Errores de diseño que impiden decidir
+
+Incluso en equipos cuantitativos experimentados se repiten cinco errores frecuentes al armar tableros financieros:
+
+1. **Saturación de indicadores:** mostrar 15 tarjetas KPI con el mismo peso visual hace que ninguna destaque.
+2. **Gráficas de adorno:** medidores tipo velocímetro, pasteles con más de 5 rebanadas o barras en 3D dificultan comparar magnitudes.
+3. **Ejes truncados sin aviso:** recortar el eje vertical de una gráfica de barras exagera diferencias pequeñas y confunde al comité.
+4. **Falta de contexto de comparación:** decir «10 alertas» no significa nada sin aclarar «de 100 emisoras analizadas en 9 meses».
+5. **Ausencia de acción:** terminar el tablero en el diagnóstico sin señalar qué revisar primero, quién responde ni en qué plazo.
+
 ## Buenas prácticas de claridad y trazabilidad
 
 ### Claridad visual
@@ -144,9 +166,11 @@ Intercambien el borrador del tablero del proyecto final (o el tablero de una sol
 
 ## Lecturas recomendadas
 
-**Stephen Few.** *Why Most Dashboards Fail*. [PDF](https://blogs.ischool.berkeley.edu/i247s13/files/2013/02/WhyMostDashboardsFail.pdf). Errores frecuentes de diseño de tableros.
+**Stephen Few.** *Why Most Dashboards Fail*. [PDF](https://blogs.ischool.berkeley.edu/i247s13/files/2013/02/WhyMostDashboardsFail.pdf). Errores frecuentes de diseño de tableros ejecutivos.
 
-**`[COMPLETAR: lecturas o ejemplos de tableros adicionales que el autor desee recomendar para este capítulo]`**
+**Mitchell, M. et al. (2019).** Model Cards for Model Reporting. *Proceedings of FAT* '19*, 220–229. Referencia sobre cómo documentar parámetros, alcance y límites junto a los resultados de un modelo.
+
+**Gebru, T. et al. (2021).** Datasheets for datasets. *Communications of the ACM, 64*(12), 86–92. Guía para sostener la trazabilidad de las fuentes mostradas en el tablero.
 
 ---
 

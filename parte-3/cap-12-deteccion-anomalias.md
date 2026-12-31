@@ -58,6 +58,17 @@ donde:
 | Uso típico | Fraude, gastos atípicos, auditoría | Detección de novedad sobre base limpia |
 :::
 
+### Detección de atípicos frente a detección de novedad
+
+En la práctica bancaria conviene distinguir dos tareas relacionadas pero diferentes:
+
+- **Detección de atípicos (*outlier detection*):** los datos históricos de entrenamiento ya contienen algunas anomalías mezcladas con operaciones normales. La pregunta es: *¿qué datos de esta misma base se alejan del patrón general?* Isolation Forest suele funcionar mejor aquí porque tolera contaminación.
+- **Detección de novedad (*novelty detection*):** los datos históricos están limpios (solo contienen comportamiento normal verificado). La pregunta es: *¿esta transacción nueva se parece a lo que ya conocemos?* One-Class SVM encaja mejor cuando se dispone de una base de referencia depurada.
+
+### Por qué transformamos con `log(1 + x)` antes de escalar
+
+Variables como el **monto**, la **distancia en kilómetros** y la **antigüedad de la cuenta** suelen tener colas derechas muy largas: casi todas las compras son de cientos de pesos, pero unas pocas superan los cincuenta mil. Si aplicas `StandardScaler` directamente sobre el monto crudo, esos pocos casos extremos dominan la escala. Al aplicar primero $\ln(1 + x)$ (`np.log1p` en Python, que además admite valores iguales a `0`), las diferencias extremas se comprimen sin perder el orden entre operaciones y los modelos distinguen mejor los patrones sutiles.
+
 ## Selección de umbrales y costos de error
 
 Ambos modelos entregan un puntaje continuo, **no una decisión binaria**. Para decidir dónde cortar con umbral $u$, distinguimos dos errores con costos muy distintos:

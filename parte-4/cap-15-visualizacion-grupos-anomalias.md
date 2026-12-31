@@ -61,6 +61,24 @@ Un tablero profesional acompaña el mapa con cuatro tablas:
 3. **Bitácora de alertas:** lista de acción con ticker, nivel, grupo, *score* de Isolation Forest, motivo (métrica con mayor $|z|$) y valor de $z$.
 4. **Resumen por nivel:** verifica si las acciones alertadas realmente tienen métricas más extremas que las normales.
 
+### Reglas prácticas para leer el mapa y diseñar las tablas
+
+Al presentar una proyección PCA 2D junto a sus tablas, conviene respetar cinco reglas de lectura y diseño:
+
+- **Lee distancias con cautela:** dos puntos cercanos tienen fichas parecidas *en lo que alcanza a ver el plano*, pero pueden diferir en el porcentaje de varianza no mostrado.
+- **No confundas lejanía con alerta:** un activo puede quedar en la orilla por una combinación lineal coherente (por ejemplo, alto retorno con alta volatilidad) sin ser aislado rápidamente por Isolation Forest, y viceversa.
+- **Alineación y unidades consistentes:** en toda tabla, alinea números a la derecha, usa siempre las mismas unidades y decimales por columna y ordena las filas por la variable que guía la acción (`Score_anomalia` o `Sharpe`).
+- **Color accesible:** nunca confíes el significado únicamente a rojo y verde; refuerza cada nivel con etiquetas de texto (`Alta`, `Media`, `Vigilancia`, `Normal`) y contornos diferenciados.
+- **Etiquetado selectivo:** en un universo de 100 acciones, etiquetar todos los puntos vuelve ilegible la gráfica. Etiqueta solo las alertas prioritarias (`Alta` y `Media`) y deja el detalle completo en la tabla.
+
+### Cómo interpretar las flechas de un *biplot*
+
+Cuando agregas flechas de *loadings* sobre el mapa PCA (*biplot*), cada flecha indica hacia dónde «empuja» una métrica estandarizada:
+
+- Flechas que apuntan en la **misma dirección** representan métricas positivamente correlacionadas (por ejemplo, volatilidad y beta).
+- Flechas en **sentido opuesto** reflejan relación inversa.
+- Flechas **más largas** indican métricas mejor representadas en el plano 2D.
+
 ## Ejemplo resuelto: lectura de un *z-score* y un motivo de alerta
 
 En el laboratorio de 100 acciones, supón que la volatilidad anual promedio es `31.4 %` con desviación estándar de `8.2 %`, y una emisora (`TSLA` en el ejemplo ilustrativo de clase) registra `57.1 %`:

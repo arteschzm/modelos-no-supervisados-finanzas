@@ -43,6 +43,17 @@ En modelos no supervisados para finanzas, omitir los límites es tan grave como 
 - **Pérdida de información en proyecciones:** un mapa PCA 2D del 67 %–70 % oculta cerca de un tercio de la varianza.
 - **Calidad y origen de datos:** advertir faltantes imputados, activos excluidos y, en ejercicios académicos, si los datos son **simulados**.
 
+### Adaptar el mensaje a cada audiencia del comité
+
+Los mismos resultados interesan por razones distintas a cada silla de la mesa. Un buen analista mantiene **los mismos hechos y límites**, pero ajusta el énfasis:
+
+| Audiencia | Qué necesita saber primero | Riesgo de comunicación a evitar |
+|---|---|---|
+| **Dirección General** | Recomendación principal, impacto esperado y riesgo reputacional | Ahogarla con fórmulas o detalles de librerías |
+| **Área Comercial** | Qué perfiles son defendibles para clientes y qué no puede prometerse en un folleto | Dejar que una media del grupo se venda como «retorno garantizado» |
+| **Unidad de Riesgos** | Concentración real, volatilidad, caídas extremas, liquidez y estabilidad (*bootstrap*) | Ocultar observaciones frontera o grupos inestables |
+| **Cumplimiento y auditoría** | Trazabilidad del dato, supuestos, sesgos y prevención de fuga temporal | Presentar un rendimiento *a posteriori* como historial real |
+
 ## Recomendaciones para la decisión
 
 Una recomendación vaga («seguir monitoreando el riesgo») no sirve para asignar presupuesto ni responsabilidades. Toda recomendación debe responder cinco preguntas (**QUÉ, QUIÉN, CUÁNDO, CÓMO SE MIDE y QUÉ PASA SI FALLA**):
@@ -56,6 +67,23 @@ Una recomendación vaga («seguir monitoreando el riesgo») no sirve para asigna
 | **2** | Revisar límites de exposición en el grupo `Rezagado` (`S7T9`, *drawdown* −39.2 %) | Unidad de Riesgos | Próximo comité | Reducción de peso si persiste bajo tesis |
 | **3** | Recalibrar umbrales de Isolation Forest al cierre trimestral | Ciencia de datos | Trimestral | Precisión semanal y cumplimiento de SLA |
 :::
+
+### Cómo expresar incertidumbre sin perder claridad
+
+Muchas veces los analistas dudan entre sonar demasiado seguros o demasiado vagos. Estas fórmulas verbales comunican rigor sin perder firmeza:
+
+- En lugar de *«El modelo prueba que existen cuatro grupos reales»*, escribe: **«Con las métricas y el periodo analizados, la partición en cuatro perfiles resulta la más estable e interpretable.»**
+- En lugar de *«S1T9 tiene fraude o manipulación»*, escribe: **«S1T9 presenta un pico de volumen inusual que justifica una revisión documental en 48 horas.»**
+- En lugar de *«El portafolio por clúster siempre gana»*, escribe: **«En la evaluación fuera de muestra, la asignación por clúster redujo la volatilidad y la concentración frente a pesos iguales.»**
+
+### Lista de revisión final antes de enviar la nota
+
+- [ ] El título comunica la **decisión o hallazgo**, no el nombre del algoritmo.
+- [ ] El primer párrafo resume la recomendación en máximo cuatro líneas.
+- [ ] Cada afirmación importante se apoya en una cifra exacta tomada del tablero o tabla maestra.
+- [ ] Existe una sección explícita de **límites del análisis**.
+- [ ] Cada recomendación nombra acción, responsable, plazo e indicador de revisión.
+- [ ] Todo cabe en **una sola página** legible sin reducir la fuente.
 
 ## Ejemplo resuelto: transformar una frase técnica en ejecutiva
 
@@ -100,7 +128,11 @@ Toma los resultados del laboratorio de 100 tickers del [capítulo 15](cap-15-vis
 
 ## Lecturas recomendadas
 
-`[COMPLETAR: lecturas o guías de comunicación ejecutiva que el autor desee recomendar para este capítulo]`
+**Mitchell, M. et al. (2019).** Model Cards for Model Reporting. *Proceedings of FAT* '19*, 220–229. Cómo reportar resultados, supuestos y límites de un modelo con transparencia ante audiencias no técnicas.
+
+**Suresh, H., y Guttag, J. (2021).** A Framework for Understanding Sources of Harm throughout the Machine Learning Life Cycle. *Proceedings of EAAMO '21*. Referencia útil para identificar y comunicar riesgos derivados de los datos y del uso del modelo.
+
+**Gebru, T. et al. (2021).** Datasheets for datasets. *Communications of the ACM, 64*(12), 86–92. Buenas prácticas para documentar origen, cobertura y restricciones.
 
 ---
 

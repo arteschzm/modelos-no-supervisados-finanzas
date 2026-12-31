@@ -90,6 +90,28 @@ Para evitar traslapes o vacíos, la **matriz RACI** asigna un único responsable
 
 *(R = ejecuta, A = rinde cuentas, C = se le consulta, I = se le informa.)*
 
+### Cómo evitar el rezago y calibrar por capacidad
+
+Supón que un equipo tiene $N_a$ analistas y cada uno puede revisar con rigor hasta $c_a$ casos por jornada. La **capacidad diaria total** es $C_{\text{día}} = N_a \cdot c_a$. Si el modelo dispara $A_{\text{día}}$ alertas en promedio:
+
+- Cuando $A_{\text{día}} \le C_{\text{día}}$, la cola se mantiene bajo control y el SLA es alcanzable.
+- Cuando $A_{\text{día}} > C_{\text{día}}$, se acumula un **rezago** de $A_{\text{día}} - C_{\text{día}}$ casos por día. En una sola semana hábil ese exceso se multiplica por cinco y los casos urgentes empiezan a vencerse sin revisión.
+
+Cuando ocurre ese desbalance, existen tres palancas ordenadas antes de contratar más personal:
+
+1. **Separar niveles:** subir a `Rojo` solo el percentil más crítico (bloqueo o llamada inmediata) y mantener en `Amarillo` la cola asíncrona.
+2. **Enriquecer variables:** agregar reglas de contexto (como compras repetidas en pocos minutos o cambios de dispositivo) para elevar la precisión sin perder fraude grave.
+3. **Ajustar el umbral con evidencia:** mover el corte hacia arriba documentando en la bitácora cuántos fraudes adicionales podrían escaparse y cuál es el costo aceptado por la jefatura.
+
+### Señales para recalibrar el sistema
+
+Un protocolo vivo fija de antemano **cuándo revisar los umbrales**:
+
+- **Cambio en la tasa de alertas:** sube o baja más de 30 % durante dos semanas seguidas sin cambio en el volumen de operaciones.
+- **Deterioro de calidad:** la precisión en nivel `Rojo` o `Amarillo` cae sostenidamente por debajo de la meta acordada.
+- **Incumplimiento de SLA:** el cumplimiento diario cae bajo el umbral operativo (por ejemplo, `90 %`) durante varios días consecutivos.
+- **Cambio de negocio o costos:** apertura de un canal nuevo (como comercio electrónico), aumento del ticket promedio o cambio en el costo de revisión manual.
+
 ## Ejemplo resuelto: 30 días de operación en pequeño
 
 Supón una jornada de **200 transacciones** en una *fintech* con 2 fraudes reales. El sistema emite **10 alertas**, acierta **1 fraude**, deja pasar **1 fraude** y atiende **9 de las 10 alertas** dentro de su SLA con un equipo de **2 analistas**:
