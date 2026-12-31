@@ -172,7 +172,7 @@ Un valor alto dice que el árbol resume bien las distancias. No dice que los gru
 
 ## Laboratorio en Python
 
-El cuaderno completo está aquí: {download}`cap-07-clustering-jerarquico.ipynb <../cuadernos/cap-07-clustering-jerarquico.ipynb>`. Puedes abrirlo en Google Colab con **Archivo → Subir cuaderno**.
+[Abrir el cuaderno en Google Colab](https://colab.research.google.com/github/arteschzm/modelos-no-supervisados-finanzas/blob/main/cuadernos/cap-07-clustering-jerarquico.ipynb).
 
 Usamos seis personas descritas por sus años de experiencia laboral y su número de empleos, un ejemplo pequeño que permite revisar cada resultado a mano.
 
