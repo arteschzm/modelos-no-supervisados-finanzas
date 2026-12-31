@@ -5,10 +5,6 @@ short_title: "17. Nota ejecutiva y narrativa"
 
 *Tema 4.3 del programa: mensajes clave y límites del análisis (4.3.1); recomendaciones para la decisión (4.3.2).*
 
-:::{warning} Borrador para revisión del autor
-No se incluyeron láminas de clase específicas para este capítulo. Este borrador se redactó a partir del **programa oficial (V5799)** y del enfoque de comunicación para comités presente en los casos del libro. Requiere revisión y ajustes del autor antes de publicarse como versión definitiva.
-:::
-
 ## La pregunta financiera
 
 Después de semanas de limpieza, agrupamiento, PCA y detección de anomalías, el director general solo leerá **una página**. No le interesa qué función de `scikit-learn` usaste: necesita saber qué encontraste, qué tan confiable es y qué decisión recomiendas tomar el lunes. **¿Cómo se transforma un análisis técnico en una nota ejecutiva de una página clara, honesta y accionable?**
@@ -136,4 +132,4 @@ Toma los resultados del laboratorio de 100 tickers del [capítulo 15](cap-15-vis
 
 ---
 
-*Borrador elaborado con apoyo de inteligencia artificial a partir del programa oficial (V5799) y del enfoque de comunicación del curso. Pendiente de revisión final del Mtro. Arturo Emmanuel Sánchez Muñoz.*
+*Elaboración del Mtro. Arturo Emmanuel Sánchez Muñoz, Universidad de Guadalajara, a partir de sus clases, cuadernos y casos. La estructura, la redacción y el código se trabajaron con apoyo de inteligencia artificial.*

@@ -5,10 +5,6 @@ short_title: "16. Estructura del tablero"
 
 *Tema 4.2 del programa: secciones mínimas y consistencia (4.2.1); buenas prácticas de claridad y trazabilidad (4.2.2).*
 
-:::{warning} Borrador para revisión del autor
-No se incluyeron láminas de clase específicas para este capítulo. Este borrador se redactó a partir del **programa oficial (V5799)** y de la estructura de tablero implementada en el cuaderno de laboratorio (`visualizacion-grupos-anomalias.ipynb`). Requiere revisión y ajustes del autor antes de publicarse como versión definitiva.
-:::
-
 ## La pregunta financiera
 
 Un analista puede tener un modelo sólido, gráficas bonitas y diez pestañas llenas de indicadores, y aun así dejar al comité de inversión sin saber qué decidir. **¿Qué debe incluir un tablero para que un comité entienda el hallazgo en un minuto y pueda auditarlo después?**
@@ -174,4 +170,4 @@ Intercambien el borrador del tablero del proyecto final (o el tablero de una sol
 
 ---
 
-*Borrador elaborado con apoyo de inteligencia artificial a partir del programa oficial (V5799) y del cuaderno de clase `visualizacion-grupos-anomalias.ipynb`. Pendiente de revisión final del Mtro. Arturo Emmanuel Sánchez Muñoz.*
+*Elaboración del Mtro. Arturo Emmanuel Sánchez Muñoz, Universidad de Guadalajara, a partir de sus clases, cuadernos y casos. La estructura, la redacción y el código se trabajaron con apoyo de inteligencia artificial.*
